@@ -14,7 +14,7 @@ buyer imaginable. No hedging, no throat clearing, one sentence.
 import os
 
 LINE = (
-    "In 2027, Bitcoin passes $250,000, and the banks that called it a "
+    "By 2027, Bitcoin passes $250,000 — and the banks that called it a "
     "scam start selling it to your grandmother."
 )
 
